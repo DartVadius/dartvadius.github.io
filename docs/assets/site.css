@@ -58,6 +58,7 @@ body { margin: 0; background: var(--bg); }
 .list { padding: 8px 0 56px; }
 .item { display: grid; grid-template-columns: 220px 1fr; gap: 24px; padding: 24px 0;
   border-bottom: 1px solid var(--line); align-items: center; }
+.item.item--text { grid-template-columns: 1fr; }  /* a post without a cover */
 .item img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 5px; display: block; }
 .item h3 { font: 600 24px/1.2 Alegreya, serif; color: var(--ink-strong); margin: 6px 0 6px; }
 .item p { margin: 0; font-size: 17px; color: var(--ink-muted); }
@@ -94,7 +95,7 @@ body { margin: 0; background: var(--bg); }
 .prose li { margin: 0 0 6px; }
 .prose li::marker { color: var(--brass); }
 figure { margin: 28px 0; }
-figure img { width: 100%; border-radius: 6px; display: block; }
+figure img, figure video { width: 100%; height: auto; border-radius: 6px; display: block; }
 figcaption { font-size: 15px; color: var(--ink-dim); margin-top: 9px; line-height: 1.45; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .pair img { aspect-ratio: 4/3; object-fit: cover; }

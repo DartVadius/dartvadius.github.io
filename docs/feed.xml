@@ -1,5 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>dartvadius — a diary about globes, cartography, programming and AI</title><link>https://dartvadius.github.io/</link><description>Notes on Terrella, an interactive 3D globe app, on cartography, programming and AI.</description><language>en</language><atom:link href="https://dartvadius.github.io/feed.xml" rel="self" type="application/rss+xml"/><item><title>How I didn&#x27;t buy a globe and made my own</title><link>https://dartvadius.github.io/how-i-didnt-buy-a-globe/</link><guid isPermaLink="true">https://dartvadius.github.io/how-i-didnt-buy-a-globe/</guid><pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate><category>Development</category><category>AI</category><description>I&#x27;ve always loved globes and maps. One day I decided to scratch an old itch and buy a globe for my home — and nothing went to plan.</description><content:encoded><![CDATA[<p><img src="https://dartvadius.github.io/assets/img/posts/how-i-didnt-buy-a-globe/cover.webp" alt=""></p><h2>The inner killjoy</h2>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>dartvadius — a diary about globes, cartography, programming and AI</title><link>https://dartvadius.github.io/</link><description>Notes on Terrella, an interactive 3D globe app, on cartography, programming and AI.</description><language>en</language><atom:link href="https://dartvadius.github.io/feed.xml" rel="self" type="application/rss+xml"/><item><title>Terrella in #30DayMapChallenge 2026</title><link>https://dartvadius.github.io/30daymapchallenge-2026/</link><guid isPermaLink="true">https://dartvadius.github.io/30daymapchallenge-2026/</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><category>#30DayMapChallenge</category><category>Cartography</category><description>Four days of the November map challenge, four clips from one app: rivers, 8,000 years of world history, a classic political globe and the starry sky.</description><content:encoded><![CDATA[<p>Every November, map makers around the world take on #30DayMapChallenge: thirty days, thirty themes, one map a day. Topi Tjukanov started it in 2019, and since then it has caught on with everyone who loves maps — from professional GIS analysts to people who drew their first map yesterday. There is one rule: a map on the day’s theme, made with anything you like.</p>
+<p>I wouldn’t have managed thirty maps, and I didn’t try. But Terrella can do a lot out of the box, so I picked a few themes the app already had an answer for. Here’s how it turned out.</p>
+
+<h2>Day 2. Lines</h2>
+<figure><video data-autoplay muted loop playsinline preload="none" width="960" height="640"
+  poster="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/lines-loop.webp" aria-label="The hydrographic globe turns and zooms into the Amazon basin and its river network">
+  <source src="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/lines-loop.mp4" type="video/mp4"></video></figure>
+<p>The hydrographic globe: rivers and lakes over parchment-coloured land, with the relief of the sea floor. The rivers aren’t painted into a picture — they are drawn as vector lines, so they stay sharp at any zoom. For the clip I chose the Amazon basin.</p>
+<p>Data: Natural Earth.</p>
+
+<h2>Day 3. Polygons</h2>
+<figure><video data-autoplay muted loop playsinline preload="none" width="960" height="640"
+  poster="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/polygons-clip.webp" aria-label="The historical globe: state borders around the Mediterranean, Egypt and Mesopotamia change from 6000 BC to today, with the year in the corner">
+  <source src="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/polygons-clip.mp4" type="video/mp4"></video></figure>
+<p>The historical globe: the Mediterranean, Egypt and Mesopotamia from 6000 BC to the present day. Every state is a polygon with its own dates, and as the time slider moves, the borders are redrawn. The earliest cultures are outlined with a dashed line: nobody ever surveyed their borders, they are an estimate, and passing that off as an exact map would be dishonest.</p>
+<p>Data: Cliopatria (Seshat Global History Databank), CC BY 4.0.</p>
+
+<h2>Day 6. Vintage</h2>
+<figure><video data-autoplay muted loop playsinline preload="none" width="960" height="640"
+  poster="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/vintage-loop.webp" aria-label="The political globe with coloured countries and a lacquer sheen turns slowly">
+  <source src="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/vintage-loop.mp4" type="video/mp4"></video></figure>
+<p>The political globe — the one Terrella started with. It was always meant to look like an old desk globe: coloured countries, neat lettering, a grid of parallels and meridians, and a lacquer sheen that glides over the sphere as it turns. No satellite imagery, no fancy graphics or effects — just a classic globe you want to spin in your hands.</p>
+<p>Data: Natural Earth.</p>
+
+<h2>Day 15. Inside out</h2>
+<figure><video data-autoplay muted loop playsinline preload="none" width="960" height="640"
+  poster="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/inside-out-loop.webp" aria-label="The star globe with its constellations seen from outside dissolves into a panorama of the sky from inside">
+  <source src="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/inside-out-loop.mp4" type="video/mp4"></video></figure>
+<p>The star globe, first from outside, the way the sky was painted on antique celestial globes, and then from inside — the way we see it. It is the same globe; only the projection changes: orthographic outside, stereographic inside.</p>
+<p>Data: the HYG star database.</p>
+
+<h2>Wrapping up</h2>
+<p>Four days out of thirty is modest, but not bad for a start. I hope Terrella will have more to show next November.</p>
+<p>All the posts are on my <a href="https://mastodon.social/@DartVadius">Mastodon</a>, and everyone else’s maps are in the <a href="https://30daymapchallenge.com/galleries/">challenge galleries</a>.</p>]]></content:encoded></item><item><title>How I didn&#x27;t buy a globe and made my own</title><link>https://dartvadius.github.io/how-i-didnt-buy-a-globe/</link><guid isPermaLink="true">https://dartvadius.github.io/how-i-didnt-buy-a-globe/</guid><pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate><category>Development</category><category>AI</category><description>I&#x27;ve always loved globes and maps. One day I decided to scratch an old itch and buy a globe for my home — and nothing went to plan.</description><content:encoded><![CDATA[<p><img src="https://dartvadius.github.io/assets/img/posts/how-i-didnt-buy-a-globe/cover.webp" alt=""></p><h2>The inner killjoy</h2>
 <p>I started browsing online shops, and that's when my inner killjoy woke up. There's no room for a globe in the flat. It'll stand in a corner gathering dust. And anyway, things tie you to a place, and a programmer is a proud and free bird.</p>
 <p>He was hard to argue with. Then it hit me: I'm a programmer. Why not make a globe with my own hands — one I could slip into my pocket and carry everywhere?</p>
 <p>To be fair, I did go to Google Play first to look for a ready-made one. There are plenty of globes there, but none quite like the one I had in mind. I wanted a globe that felt like a real desk globe: colourful countries, neat lettering, and the sense that you're turning an object in your hands rather than looking at a satellite photo. So I'd build it myself.</p>

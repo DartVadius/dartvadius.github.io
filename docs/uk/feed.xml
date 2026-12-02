@@ -1,5 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>dartvadius — щоденник про глобуси, картографію, програмування та ШІ</title><link>https://dartvadius.github.io/uk/</link><description>Нотатки про Terrella — застосунок з інтерактивним 3D-глобусом, про картографію, програмування та ШІ.</description><language>uk</language><atom:link href="https://dartvadius.github.io/uk/feed.xml" rel="self" type="application/rss+xml"/><item><title>Як я не купив глобус і зробив свій</title><link>https://dartvadius.github.io/uk/how-i-didnt-buy-a-globe/</link><guid isPermaLink="true">https://dartvadius.github.io/uk/how-i-didnt-buy-a-globe/</guid><pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate><category>Розробка</category><category>ШІ</category><description>Мені завжди подобалися глобуси й мапи. Якось я вирішив закрити старий гештальт і купити собі глобус додому, і все пішло не за планом.</description><content:encoded><![CDATA[<p><img src="https://dartvadius.github.io/assets/img/posts/how-i-didnt-buy-a-globe/cover.webp" alt=""></p><h2>Зануда всередині</h2>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>dartvadius — щоденник про глобуси, картографію, програмування та ШІ</title><link>https://dartvadius.github.io/uk/</link><description>Нотатки про Terrella — застосунок з інтерактивним 3D-глобусом, про картографію, програмування та ШІ.</description><language>uk</language><atom:link href="https://dartvadius.github.io/uk/feed.xml" rel="self" type="application/rss+xml"/><item><title>Террелла в #30DayMapChallenge 2026</title><link>https://dartvadius.github.io/uk/30daymapchallenge-2026/</link><guid isPermaLink="true">https://dartvadius.github.io/uk/30daymapchallenge-2026/</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><category>#30DayMapChallenge</category><category>Картографія</category><description>Чотири дні листопадового картографічного челенджу, чотири кліпи з одного застосунку: річки, історія світу за 8000 років, класичний політичний глобус і зоряне небо.</description><content:encoded><![CDATA[<p>Щолистопада картографи з усього світу влаштовують #30DayMapChallenge: тридцять днів, тридцять тем, по карті на день. Вигадав його Топі Тюканов у 2019 році, і відтоді челендж полюбили найрізноманітніші любителі картографії — від професійних ГІС-аналітиків до людей, які намалювали свою першу карту вчора. Правило одне: карта на тему дня, зроблена чим завгодно.</p>
+<p>Тридцять карт я б не потягнув, та й не прагнув. Зате Террелла багато чого вміє з коробки, і я вирішив вибрати кілька тем, під які в застосунку вже були готові рішення. Ось що вийшло.</p>
+
+<h2>День 2. Лінії</h2>
+<figure><video data-autoplay muted loop playsinline preload="none" width="960" height="640"
+  poster="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/lines-loop.webp" aria-label="Гідрографічний глобус обертається й наближається до басейну Амазонки з мережею річок">
+  <source src="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/lines-loop.mp4" type="video/mp4"></video></figure>
+<p>Гідрографічний глобус: річки й озера поверх пергаментного суходолу та рельєф морського дна. Річки тут не намальовані на картинці, а проведені векторними лініями, тому лишаються чіткими за будь-якого збільшення. Для відео я вибрав басейн Амазонки.</p>
+<p>Дані: Natural Earth.</p>
+
+<h2>День 3. Полігони</h2>
+<figure><video data-autoplay muted loop playsinline preload="none" width="960" height="640"
+  poster="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/polygons-clip.webp" aria-label="Історичний глобус: кордони держав Середземномор’я, Єгипту та Месопотамії змінюються з 6000 року до н. е. до наших днів, у кутку йде рік">
+  <source src="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/polygons-clip.mp4" type="video/mp4"></video></figure>
+<p>Історичний глобус: Середземномор’я, Єгипет і Месопотамія з 6000 року до нашої ери до наших днів. Кожна держава — це полігон зі своїми датами життя, і коли повзунок часу рухається, кордони перемальовуються. Найдавніші культури обведені пунктиром: їхніх кордонів ніхто не вимірював, це оцінка, і видавати її за точну карту було б нечесно.</p>
+<p>Дані: Cliopatria (Seshat Global History Databank), CC BY 4.0.</p>
+
+<h2>День 6. Вінтаж</h2>
+<figure><video data-autoplay muted loop playsinline preload="none" width="960" height="640"
+  poster="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/vintage-loop.webp" aria-label="Політичний глобус із кольоровими країнами та лаковим відблиском повільно обертається">
+  <source src="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/vintage-loop.mp4" type="video/mp4"></video></figure>
+<p>Політичний глобус — той, з якого Террелла починалася. Він і задумувався як старий настільний глобус: кольорові країни, акуратні підписи, сітка паралелей і меридіанів та лаковий відблиск, що ковзає кулею, коли та обертається. Жодних супутникових знімків, графіки та спецефектів — лише класичний глобус, який хочеться крутити в руках.</p>
+<p>Дані: Natural Earth.</p>
+
+<h2>День 15. Навиворіт</h2>
+<figure><video data-autoplay muted loop playsinline preload="none" width="960" height="640"
+  poster="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/inside-out-loop.webp" aria-label="Зоряний глобус із сузір’ями ззовні плавно змінюється панорамою неба зсередини">
+  <source src="https://dartvadius.github.io/assets/img/posts/30daymapchallenge-2026/inside-out-loop.mp4" type="video/mp4"></video></figure>
+<p>Зоряний глобус спершу ззовні, як його малювали на старовинних небесних глобусах, а потім зсередини — так, як небо бачимо ми. Це той самий глобус, у якого змінюється лише проєкція. Ззовні — ортографічна, зсередини — стереографічна.</p>
+<p>Дані: каталог зірок HYG.</p>
+
+<h2>Підсумок</h2>
+<p>Чотири дні з тридцяти — скромно, але для початку непогано. Сподіваюся, наступного листопада Террелла матиме що показати ще.</p>
+<p>Усі пости лежать у моєму <a href="https://mastodon.social/@DartVadius">Mastodon</a>, а роботи інших учасників — у <a href="https://30daymapchallenge.com/galleries/">галереї челенджу</a>.</p>]]></content:encoded></item><item><title>Як я не купив глобус і зробив свій</title><link>https://dartvadius.github.io/uk/how-i-didnt-buy-a-globe/</link><guid isPermaLink="true">https://dartvadius.github.io/uk/how-i-didnt-buy-a-globe/</guid><pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate><category>Розробка</category><category>ШІ</category><description>Мені завжди подобалися глобуси й мапи. Якось я вирішив закрити старий гештальт і купити собі глобус додому, і все пішло не за планом.</description><content:encoded><![CDATA[<p><img src="https://dartvadius.github.io/assets/img/posts/how-i-didnt-buy-a-globe/cover.webp" alt=""></p><h2>Зануда всередині</h2>
 <p>Я почав вибирати варіанти в різних онлайн-магазинах, але тут прокинувся мій внутрішній зануда. Місця в квартирі під глобус немає. Стоятиме він у кутку й збиратиме пил. І взагалі, речі прив'язують до місця, а програміст — птах гордий і вільний.</p>
 <p>Сперечатися з ним було складно. І тут я подумав: я ж програміст. Чому б не зробити глобус власноруч, тільки такий, який можна засунути в кишеню й завжди носити з собою?</p>
 <p>Для початку я чесно пішов у Google Play шукати готовий. Глобусів там вистачає, але такого, яким я його собі уявляв, не знайшлося. Мені хотілося глобус, схожий на справжній настільний: з кольоровими країнами, акуратними підписами й відчуттям, що крутиш у руках річ, а не дивишся на супутникову фотографію. Отже, роблю сам.</p>

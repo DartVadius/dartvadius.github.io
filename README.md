@@ -66,6 +66,8 @@ tags:        comma-separated keys from site.json "tags"; the first is the one
              shown on the card. Must be the same in every language.
 cover:       optional, e.g. /assets/img/posts/<slug>/cover.webp (16:9)
 cover_alt:   optional
+cover_in_post: optional, false — the cover shows only in lists and link
+             previews, not at the top of the post
 updated:     optional, YYYY-MM-DD
 draft:       optional, true
 ```
@@ -73,7 +75,9 @@ draft:       optional, true
 Body blocks the stylesheet knows: `<h2>`, `<p>`, `<figure>` + `<figcaption>`,
 `<figure><div class="pair">…</div></figure>` for before/after,
 `<div class="note">`. A looping clip is
-`<video autoplay muted loop playsinline preload="none" poster="…">` with an
+`<video data-autoplay muted loop playsinline preload="none" poster="…">`
+(`data-autoplay`: the page script starts it unless the reader asked for reduced
+motion) with an
 MP4 of a few MB at most; anything long goes to YouTube (nocookie).
 
 A post may also be `content/<lang>/posts/<slug>.md` — the same header, then a

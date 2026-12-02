@@ -213,9 +213,9 @@ def item_html(lang, slug, meta):
     primary = meta["_tags"][0]
     cover = ('<img src="%s" alt="" loading="lazy" width="960" height="540">' % esc(meta["cover"])
              if meta.get("cover") else "")
-    return ('<a class="item" href="%s">%s<div><div class="meta"><b>%s</b> · %s</div>'
+    return ('<a class="item%s" href="%s">%s<div><div class="meta"><b>%s</b> · %s</div>'
             '<h3>%s</h3><p>%s</p></div></a>'
-            % (url_for(lang, slug), cover, esc(tag_label(primary, lang)),
+            % ("" if cover else " item--text", url_for(lang, slug), cover, esc(tag_label(primary, lang)),
                human_date(meta["_date"], lang), esc(meta["title"]), esc(meta["summary"])))
 
 
@@ -262,7 +262,7 @@ def rss(lang, items):
         when = datetime(meta["_date"].year, meta["_date"].month, meta["_date"].day,
                         tzinfo=timezone.utc)
         cover = ('<p><img src="%s%s" alt=""></p>' % (SITE, esc(meta["cover"]))
-                 if meta.get("cover") else "")
+                 if meta.get("cover") and meta.get("cover_in_post") != "false" else "")
         content = cover + absolutize(body)
         entries.append(
             "<item><title>%s</title><link>%s</link><guid isPermaLink=\"true\">%s</guid>"
@@ -409,7 +409,7 @@ def main():
                             for tg in meta["_tags"])
             cover = ('<div class="wide"><img src="%s" alt="%s" width="960" height="540"></div>'
                      % (esc(meta["cover"]), esc(meta.get("cover_alt", "")))
-                     if meta.get("cover") else "")
+                     if meta.get("cover") and meta.get("cover_in_post") != "false" else "")
             head = ('<div class="post post--head"><div class="crumbs">%s</div><h1>%s</h1>'
                     '<p class="dek">%s</p><div class="byline"><span class="meta">%s · %s · %s</span>'
                     '</div></div>'
